@@ -2,6 +2,10 @@
 
 Count unique visitors and record face-based entry and exit events from a video file or an RTSP stream. Detection uses the original YOLOv8n-face model, recognition uses the original ArcFace MobileFaceNet model, and inference runs through the ONNX Runtime CPU execution provider.
 
+## Demonstration Video
+
+[Watch the 3:05 demonstration on YouTube](https://youtu.be/Ry1yMoh-gw0) to see the dashboard count visitors and the official evaluator report six of six reference events matched.
+
 ## How counting works
 
 1. The source yields a decoded frame and a timestamp. Files retain presentation times and frame order. RTSP continuously decodes into a latest-frame buffer. A webcam uses elapsed monotonic time.
@@ -109,4 +113,4 @@ SQLite is the authoritative event record. Each crop is staged and synced before 
 
 The unchanged visit rules expire an identified visit after more than two seconds without a sighting. A covered face can therefore generate another visit for someone who stayed in view. A single eligible observation can also enroll an extra ID. Deferred enrollment prevented one such split but missed a brief newcomer and remains disabled. Recognition intervals of 1.0, 0.5 and 0.25 seconds were rejected after event regressions. The measured 98/98 measures agreement with baseline events on the supplied recordings. It does not measure real-world recognition accuracy. [Identity validation](docs/IDENTITY_VALIDATION.md)
 
-This project is a part of a hackathon run by https://katomaran.com
+This project is a part of a hackathon run by [https://katomaran.com](https://katomaran.com)
