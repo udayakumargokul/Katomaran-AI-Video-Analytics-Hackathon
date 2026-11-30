@@ -1,0 +1,22 @@
+{
+  "publisher": "FFmpeg file replay over localhost RTSP",
+  "read_sessions": 2,
+  "events_before_reconnect": 1,
+  "events_after_shutdown": 2,
+  "output": {
+    "events": 2,
+    "visitors": 1,
+    "faces_table": 1
+  },
+  "problems": [],
+  "metrics": {
+    "frames_read": 321,
+    "frames_processed": 253,
+    "wall_s": 20.86,
+    "fps": 12.13,
+    "latency_ms_p50": 170.2,
+    "latency_ms_p95": 382.3,
+    "latency_ms_max": 426.7,
+    "fps_by_tenth": []
+  }
+}

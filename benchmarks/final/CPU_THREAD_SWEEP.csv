@@ -1,0 +1,12 @@
+variant,fps,cpu_seconds,p50_ms,p95_ms,highest_sampled_threads,median_threads_with_10ms_cpu,max_sampled_rss_mib
+4-no-spin,46.01,131.589,141.2,154.6,75,17.0,502.9
+6-no-spin,51.09,145.39,123.1,142.3,79,21,499.7
+6-spin1000-rec2-sleep,59.12,158.17,108.4,116.6,75,21,501.4
+8-dec2-blas1-no-spin,48.21,166.201,131.9,150.2,19,15,355.9
+8-rec2-no-spin,49.14,165.629,130.3,149.9,77,22.0,489.8
+default,63.11,227.786,97.3,108.9,83,22,488.2
+detector-legacy-rec2-sleep,58.58,233.745,104.8,125.0,77,21.0,487.8
+detector-spin100-rec2-sleep,55.81,198.684,110.3,138.1,77,23,489.8
+detector-spin1000-default,60.49,202.772,101.7,124.3,83,22,488.5
+detector-spin1000-rec2-sleep,59.15,201.81,102.4,124.9,77,22,489.8
+no-spin,50.52,168.706,126.8,143.5,83,23,503.9

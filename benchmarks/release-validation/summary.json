@@ -1,0 +1,28 @@
+{
+  "videos": 23,
+  "frames": 33284,
+  "passes": 21,
+  "visitors_agree": 23,
+  "baseline_events": 98,
+  "final_events": 98,
+  "matches": 98,
+  "identity_matches": 98,
+  "identity_clips": 23,
+  "median_speedup": 3.39,
+  "original_cpu_s": 13505.4,
+  "final_cpu_s": 3916.4,
+  "cpu_reduction_pct": 71.0,
+  "original_median_peak": 1009.0,
+  "final_median_peak": 482.0,
+  "median_peak_reduction_pct": 52.2,
+  "median_fps": 52.18,
+  "median_p95": 130.8,
+  "historical_correctness_differences": [],
+  "elapsed_s": "652.6",
+  "historical_performance_worse_clip_counts": {
+    "fps": 16,
+    "p95": 16,
+    "cpu": 15,
+    "memory": 15
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "source": "record_20250620_190727.mp4",
+  "repeat": 1,
+  "video_frames": 1502,
+  "video_fps": 25.033333333333335,
+  "speed": {
+    "fps": 43.87,
+    "x_real_time": 1.75,
+    "frames_read": 1502,
+    "frames_processed": 1502,
+    "fps_first_tenth": 39.21,
+    "fps_last_tenth": 45.93,
+    "wall_s_end_to_end": 34.61
+  },
+  "latency_ms": {
+    "p50": 135.9,
+    "p95": 151.0,
+    "max": 188.5
+  },
+  "cpu": {
+    "cpu_s": 210.0,
+    "avg_cores": 6.07,
+    "avg_load_pct_of_machine": 37.9
+  },
+  "memory_mb": {
+    "peak": 482,
+    "growth": 25.3,
+    "growth_per_min": 62.7
+  },
+  "output_check": {
+    "passed": true,
+    "problems": [],
+    "events": 4,
+    "visitors": 2,
+    "faces_table": 2,
+    "kill_test": null
+  },
+  "baseline": {
+    "speedup": 3.07,
+    "events_matching": 4,
+    "events_in_baseline": 4,
+    "events_now": 4,
+    "visitors_in_baseline": 2
+  }
+}
